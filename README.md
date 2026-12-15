@@ -25,4 +25,4 @@ An interactive demo for an introductory linear algebra course (written with MAT2
 
 ## Development
 
-Plain HTML, CSS and JavaScript with no build step and no dependencies. Open `index.html` in a browser, or serve the folder (`python3 -m http.server`). The live copy is served from the `2d-transform/` folder of [kylebower.github.io](https://github.com/kylebower/kylebower.github.io), so copy `index.html`, `style.css` and `app.js` there after a change. Bump the `?v=` number on the CSS and JS links in `index.html` with each change so browsers load the new files instead of cached ones.
+Plain HTML, CSS and JavaScript with no build step and no dependencies. Open `index.html` in a browser, or serve the folder (`python3 -m http.server`). The live copy is served from the `2d-transform/` folder of [kylebower.github.io](https://github.com/kylebower/kylebower.github.io), so copy `index.html`, `style.css` and `app.js` there after a change.
