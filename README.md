@@ -7,7 +7,7 @@ An interactive demo for an introductory linear algebra course (written with MAT2
 ## What it shows
 
 - **The columns of A.** Drag the tips of Ae₁ and Ae₂, or type the four entries. Dragging snaps to 0.5 by default (change it under *Show*).
-- **The transformed plane.** The image of the grid, with the original grid underneath. *Play* slides the plane from I to A through (1−t)I + tA.
+- **The transformed plane.** The image of the grid, with the original grid underneath. *Play* slides the plane from I to A through (1−t)I + tA, except that a rotation (or a rotation with scaling) turns the plane through the angle as it goes, rather than shrinking it through the middle.
 - **Determinant.** The image of the unit square, with its signed area. It turns orange when det A < 0 (orientation reverses). Turn on the letter F to see the flip.
 - **Eigenvectors.** Real eigenvectors are drawn as dashed invariant lines labelled with their eigenvalues. The readout lists the characteristic polynomial, eigenvalues and eigenvectors, and says when A is a scalar matrix, not diagonalizable, has complex eigenvalues, or is singular.
 - **A test vector.** Drag x to see Ax. A note appears when x is an eigenvector.
